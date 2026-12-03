@@ -4,6 +4,9 @@ Proyek contoh Flutter untuk mempelajari konsep **StatefulWidget** dan pengelolaa
 
 Aplikasi menampilkan sebuah teks di tengah layar dan tombol **"Perbesar"**. Saat tombol ditekan, ukuran font teks berubah dari `16.0` menjadi `32.0` dan UI diperbarui secara otomatis.
 
+<img width="248" height="322" alt="Screenshot 2026-12-03 151021" src="https://github.com/user-attachments/assets/33df1860-1b63-4a7a-96db-0541e587352f" />
+
+
 ## Fitur
 
 - Menampilkan teks dari parameter `text` pada widget kustom `BiggerText`
